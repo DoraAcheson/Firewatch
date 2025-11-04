@@ -1,0 +1,26 @@
+# secrets
+.env
+.env.*
+*.env
+*.env.*
+
+# dependencies
+**/node_modules/
+
+# hardhat artifacts
+contracts/artifacts/
+contracts/cache/
+contracts/deployments/
+contracts/fhevmTemp/
+
+# frontend builds
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+frontend/.vercel/
+
+# generated files (addresses may contain public addresses)
+frontend/abi/FireWatchAddresses.ts
+
+# misc
+.DS_Store
