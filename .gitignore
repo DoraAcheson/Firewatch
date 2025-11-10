@@ -24,3 +24,6 @@ frontend/abi/FireWatchAddresses.ts
 
 # misc
 .DS_Store
+
+# caches
+frontend/.swc/
